@@ -107,9 +107,9 @@ class ContextPath(nn.Module):
     def __init__(self, backbone_name: str = 'resnet18') -> None:
         super().__init__()
         if backbone_name == 'resnet18':
-            self.backbone = resnet18()
+            self.backbone = resnet18(weights=None)
         elif backbone_name == 'resnet34':
-            self.backbone = resnet34()
+            self.backbone = resnet34(weights=None)
         else:
             raise Exception(f'Available backbone modules: resnet18, resnet34')
 
